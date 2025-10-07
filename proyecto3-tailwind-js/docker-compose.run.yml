@@ -1,0 +1,6 @@
+version: "3.8"
+services:
+  web:
+    image: DOCKERHUB_USERNAME/proyecto3-tailwind-js:latest
+    ports:
+      - "8081:80"

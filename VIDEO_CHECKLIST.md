@@ -1,0 +1,12 @@
+# Checklist de Video (por proyecto)
+- Abrir Swagger para mostrar endpoints
+- Correr el contenedor: `docker compose -f docker-compose.build.yml up --build`
+- Mostrar app en el navegador
+- Hacer:
+  - Crear (POST)
+  - Listar (GET)
+  - Ver por ID (GET /{id})
+  - Actualizar (PUT)
+  - Eliminar (DELETE)
+- Mostrar consola/Network en DevTools con requests y respuestas
+- Cerrar contenedor
